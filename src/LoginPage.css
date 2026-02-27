@@ -1,0 +1,70 @@
+/* Container for the login page */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f4f4f9;
+}
+
+/* Card containing the login form */
+.login-card {
+  padding: 30px;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  width: 100%;
+  max-width: 400px; /* Adjust the width */
+}
+
+/* Heading of the login form */
+.login-heading {
+  text-align: center;
+  color: #333;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* Input fields styling */
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+/* Error message styling */
+.error-message {
+  color: #f44336;
+  font-size: 14px;
+  margin-top: -10px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+
+/* Styling for the login button */
+.login-button {
+  width: auto; /* Use 'auto' width for the button to be smaller and fit the text */
+  padding: 6px 12px; /* Reduced padding to make it more compact */
+  font-size: 18px; /* Smaller font size */
+  background-color: #00796b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  text-align: center; /* Center text inside the button */
+  display: inline-block; /* Keep the button compact */
+  margin: 0 auto; /* This centers the button horizontally */
+}
+
+/* Hover effect for the button */
+.login-button:hover {
+  background-color: #004d40;
+}
